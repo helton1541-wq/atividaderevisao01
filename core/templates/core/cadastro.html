@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <h1>Cadastro de Usuário</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="cpf">CPF:</label><br>
+        <input type="text" id="cpf" name="cpf" required><br><br>
+
+        <label for="data_nascimento">Data de Nascimento:</label><br>
+        <input type="date" id="data_nascimento" name="data_nascimento" required><br><br>
+
+        <label>Ocupação:</label><br>
+        <input type="checkbox" id="discente" name="ocupacao" value="Discente">
+        <label for="discente">Discente</label><br>
+        <input type="checkbox" id="docente" name="ocupacao" value="Docente">
+        <label for="docente">Docente</label><br>
+        <input type="checkbox" id="tecnico" name="ocupacao" value="Técnico">
+        <label for="tecnico">Técnico</label><br><br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+</body>
+</html>
